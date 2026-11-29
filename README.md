@@ -166,6 +166,7 @@
 | [1042-flower-planting-with-no-adjacent](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
+| [1462-course-schedule-iv](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1462-course-schedule-iv) |
 | [1631-path-with-minimum-effort](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
@@ -241,6 +242,7 @@
 | [1042-flower-planting-with-no-adjacent](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
+| [1462-course-schedule-iv](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1462-course-schedule-iv) |
 | [1631-path-with-minimum-effort](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2331-evaluate-boolean-binary-tree) |
@@ -279,6 +281,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0997-find-the-town-judge](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0997-find-the-town-judge) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1042-flower-planting-with-no-adjacent) |
+| [1462-course-schedule-iv](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1462-course-schedule-iv) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1584-min-cost-to-connect-all-points) |
 | [1791-find-center-of-star-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
@@ -961,6 +964,7 @@
 | [0210-course-schedule-ii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0210-course-schedule-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0802-find-eventual-safe-states](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0802-find-eventual-safe-states) |
+| [1462-course-schedule-iv](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1462-course-schedule-iv) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
