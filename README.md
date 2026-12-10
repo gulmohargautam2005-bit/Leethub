@@ -115,6 +115,7 @@
 | [1646-get-maximum-in-generated-array](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1646-get-maximum-in-generated-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1813-sentence-similarity-iii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1813-sentence-similarity-iii) |
 | [1834-single-threaded-cpu](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1834-single-threaded-cpu) |
@@ -253,6 +254,7 @@
 | [1559-detect-cycles-in-2d-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1625-lexicographically-smallest-string-after-applying-operations) |
 | [1631-path-with-minimum-effort](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1631-path-with-minimum-effort) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2331-evaluate-boolean-binary-tree) |
 ## Union-Find
@@ -271,6 +273,7 @@
 | [1559-detect-cycles-in-2d-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1631-path-with-minimum-effort) |
+| [1722-minimize-hamming-distance-after-swap-operations](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
