@@ -268,6 +268,7 @@
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2331-evaluate-boolean-binary-tree) |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
 ## Union-Find
 |  |
 | ------- |
@@ -319,6 +320,7 @@
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
 |  |
