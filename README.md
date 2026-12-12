@@ -127,6 +127,7 @@
 | [2101-detonate-the-maximum-bombs](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2101-detonate-the-maximum-bombs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2574-left-and-right-sum-differences](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2574-left-and-right-sum-differences) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2923-find-champion-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2923-find-champion-i) |
@@ -182,6 +183,7 @@
 | [2101-detonate-the-maximum-bombs](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2101-detonate-the-maximum-bombs) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Matrix
 |  |
 | ------- |
@@ -269,6 +271,7 @@
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Union-Find
 |  |
 | ------- |
@@ -321,6 +324,7 @@
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
 |  |
@@ -882,6 +886,7 @@
 | [0965-univalued-binary-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0965-univalued-binary-tree) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2331-evaluate-boolean-binary-tree) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Binary Tree
 |  |
 | ------- |
