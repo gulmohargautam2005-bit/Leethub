@@ -129,6 +129,7 @@
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2574-left-and-right-sum-differences](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2574-left-and-right-sum-differences) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2923-find-champion-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2923-find-champion-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -185,6 +186,7 @@
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Matrix
 |  |
 | ------- |
@@ -210,6 +212,7 @@
 | [1559-detect-cycles-in-2d-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1631-path-with-minimum-effort](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1631-path-with-minimum-effort) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2923-find-champion-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2923-find-champion-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Depth-First Search
@@ -274,6 +277,7 @@
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Union-Find
 |  |
 | ------- |
@@ -294,6 +298,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Graph Theory
 |  |
 | ------- |
