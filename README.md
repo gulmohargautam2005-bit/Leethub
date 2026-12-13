@@ -184,6 +184,7 @@
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Matrix
 |  |
 | ------- |
@@ -272,6 +273,7 @@
 | [2331-evaluate-boolean-binary-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union-Find
 |  |
 | ------- |
@@ -291,6 +293,7 @@
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1971-find-if-path-exists-in-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Graph Theory
 |  |
 | ------- |
@@ -325,6 +328,7 @@
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
+| [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
 |  |
