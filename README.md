@@ -334,6 +334,7 @@
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2924-find-champion-ii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2924-find-champion-ii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
 |  |
