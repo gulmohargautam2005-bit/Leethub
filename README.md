@@ -132,6 +132,7 @@
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2923-find-champion-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2923-find-champion-i) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Breadth-First Search
 |  |
@@ -335,6 +336,7 @@
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2924-find-champion-ii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2924-find-champion-ii) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
 |  |
@@ -362,6 +364,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1514-path-with-maximum-probability](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1514-path-with-maximum-probability) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -559,6 +562,7 @@
 | [2785-sort-vowels-in-a-string](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2785-sort-vowels-in-a-string) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2938-separate-black-and-white-balls](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2938-separate-black-and-white-balls) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [2982-find-longest-special-substring-that-occurs-thrice-ii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2982-find-longest-special-substring-that-occurs-thrice-ii) |
 ## Combinatorics
