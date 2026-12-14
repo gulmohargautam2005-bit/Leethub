@@ -188,6 +188,7 @@
 | [2467-most-profitable-path-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Matrix
 |  |
 | ------- |
@@ -337,6 +338,7 @@
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2924-find-champion-ii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2924-find-champion-ii) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
+| [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
 |  |
@@ -778,6 +780,7 @@
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2574-left-and-right-sum-differences](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2574-left-and-right-sum-differences) |
+| [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Queue
 |  |
 | ------- |
