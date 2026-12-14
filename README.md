@@ -133,6 +133,7 @@
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2923-find-champion-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2923-find-champion-i) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
+| [3243-shortest-distance-after-road-addition-queries-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Breadth-First Search
 |  |
@@ -189,6 +190,7 @@
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
+| [3243-shortest-distance-after-road-addition-queries-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
 ## Matrix
 |  |
 | ------- |
@@ -339,6 +341,7 @@
 | [2924-find-champion-ii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2924-find-champion-ii) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
+| [3243-shortest-distance-after-road-addition-queries-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
 |  |
