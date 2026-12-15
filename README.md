@@ -86,6 +86,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0746-min-cost-climbing-stairs) |
 | [0752-open-the-lock](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0778-swim-in-rising-water) |
+| [0815-bus-routes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0815-bus-routes) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0875-koko-eating-bananas](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0875-koko-eating-bananas) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -167,6 +168,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0802-find-eventual-safe-states) |
+| [0815-bus-routes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0815-bus-routes) |
 | [0841-keys-and-rooms](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0841-keys-and-rooms) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0886-possible-bipartition](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0886-possible-bipartition) |
@@ -690,6 +692,7 @@
 | [0752-open-the-lock](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0752-open-the-lock) |
 | [0771-jewels-and-stones](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0791-custom-sort-string) |
+| [0815-bus-routes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0815-bus-routes) |
 | [0859-buddy-strings](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0859-buddy-strings) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0904-fruit-into-baskets) |
