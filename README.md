@@ -135,6 +135,7 @@
 | [2923-find-champion-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2923-find-champion-i) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
+| [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Breadth-First Search
 |  |
@@ -193,6 +194,7 @@
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
+| [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Matrix
 |  |
 | ------- |
@@ -478,6 +480,7 @@
 | [1513-number-of-substrings-with-only-1s](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1759-count-number-of-homogenous-substrings) |
 | [2101-detonate-the-maximum-bombs](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2101-detonate-the-maximum-bombs) |
+| [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Memoization
 |  |
 | ------- |
@@ -717,6 +720,7 @@
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [2982-find-longest-special-substring-that-occurs-thrice-ii](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2982-find-longest-special-substring-that-occurs-thrice-ii) |
+| [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Stack
 |  |
 | ------- |
@@ -958,6 +962,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0204-count-primes) |
+| [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Linked List
 |  |
 | ------- |
