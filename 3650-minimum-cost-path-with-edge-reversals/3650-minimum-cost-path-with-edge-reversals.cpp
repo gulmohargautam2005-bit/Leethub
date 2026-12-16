@@ -1,51 +1,66 @@
 class Solution {
 public:
-    void bfs( priority_queue<vector<int>,vector<vector<int>>,greater<vector<int>>>&pq, vector<vector<vector<int>>> &res,vector<vector<int>> &distance)
+     void bfs(
+        priority_queue<pair<int,int>,
+        vector<pair<int,int>>,
+        greater<pair<int,int>>>& pq,
+        vector<vector<vector<int>>>& res,
+        vector<int>& distance)
     {
         while(!pq.empty())
         {
-            vector<int> p = pq.top();
+            pair<int,int> p = pq.top();
             pq.pop();
-             int d = p[0];
-            int node = p[1];
-            bool flag = p[2];
-            if(d>distance[node][flag])
+
+            int d = p.first;
+            int node = p.second;
+
+            if(d > distance[node])
                 continue;
-            for(int i =0;i<res[node].size();i++)
+
+            for(int i = 0; i < res[node].size(); i++)
             {
-                vector <int> curr = res[node][i];
+                vector<int> curr = res[node][i];
+
                 int neigh = curr[0];
                 int weigh = curr[1];
-                int dir   = curr[2];
-                
-                if((flag == false && dir ==0 )|| (flag ==true ))
+
+                if(distance[neigh] > d + weigh)
                 {
-                    bool newflag = flag;
-                    if(distance[neigh][newflag]>d+weigh )
-                    {
-                        distance[neigh][newflag]=d+weigh;
-                        pq.push({distance[neigh][newflag],neigh,newflag}); 
-                    }
+                    distance[neigh] = d + weigh;
+
+                    pq.push({distance[neigh], neigh});
                 }
             }
         }
     }
-    int minCost(int n, vector<vector<int>>& edges) {
+
+    int minCost(int n, vector<vector<int>>& edges)
+    {
         vector<vector<vector<int>>> res(n);
-        priority_queue<vector<int>,vector<vector<int>>,greater<vector<int>>>pq;
-        vector<vector<int>> distance(n,vector<int>(2,INT_MAX));
-        bool flag = true;
-        for(int i =0;i<edges.size();i++)
+
+        priority_queue<pair<int,int>,
+        vector<pair<int,int>>,
+        greater<pair<int,int>>> pq;
+
+        vector<int> distance(n, INT_MAX);
+
+        for(int i = 0; i < edges.size(); i++)
         {
             int src = edges[i][0];
             int dest = edges[i][1];
             int weigh = edges[i][2];
-            res[src].push_back({dest,weigh,0});
-            res[dest].push_back({src,2*weigh,1});
+
+            res[src].push_back({dest, weigh});
+            res[dest].push_back({src, 2 * weigh});
         }
-        distance[0][1]=0;
-        pq.push({0,0,1});
-        bfs(pq,res,distance);
-        return distance[n-1][1] == INT_MAX ? -1 : distance[n-1][1];
+
+        distance[0] = 0;
+        pq.push({0, 0});
+
+        bfs(pq, res, distance);
+
+        return distance[n-1] == INT_MAX
+               ? -1 : distance[n-1];
     }
 };
