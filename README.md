@@ -103,6 +103,7 @@
 | [1051-height-checker](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1200-minimum-absolute-difference) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1298-maximum-candies-you-can-get-from-boxes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1298-maximum-candies-you-can-get-from-boxes) |
 | [1389-create-target-array-in-the-given-order](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1389-create-target-array-in-the-given-order) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -178,6 +179,7 @@
 | [0994-rotting-oranges](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0994-rotting-oranges) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1298-maximum-candies-you-can-get-from-boxes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1298-maximum-candies-you-can-get-from-boxes) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1462-course-schedule-iv](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1462-course-schedule-iv) |
@@ -331,6 +333,7 @@
 | [0997-find-the-town-judge](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/0997-find-the-town-judge) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1298-maximum-candies-you-can-get-from-boxes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1298-maximum-candies-you-can-get-from-boxes) |
 | [1462-course-schedule-iv](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1462-course-schedule-iv) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1514-path-with-maximum-probability](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1514-path-with-maximum-probability) |
