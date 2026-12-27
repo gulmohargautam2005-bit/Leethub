@@ -137,6 +137,7 @@
 | [2923-find-champion-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2923-find-champion-i) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
+| [3285-find-indices-of-stable-mountains](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3285-find-indices-of-stable-mountains) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Breadth-First Search
