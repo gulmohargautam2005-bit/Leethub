@@ -310,6 +310,7 @@
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1559-detect-cycles-in-2d-grid) |
+| [1579-remove-max-number-of-edges-to-keep-graph-fully-traversable](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1631-path-with-minimum-effort) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
@@ -345,6 +346,7 @@
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1514-path-with-maximum-probability](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1514-path-with-maximum-probability) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [1579-remove-max-number-of-edges-to-keep-graph-fully-traversable](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1584-min-cost-to-connect-all-points) |
 | [1615-maximal-network-rank](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/gulmohargautam2005-bit/Leethub/tree/master/1791-find-center-of-star-graph) |
